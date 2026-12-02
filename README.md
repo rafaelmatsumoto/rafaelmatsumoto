@@ -3,7 +3,7 @@
 
 ### 💫 About Me
 
-👨‍💻 I work on email infrastructure at Bird, mostly around Momentum, a high-volume MTA, and the services around it. My day to day is deliverability, DKIM and DNS edge cases, and reliability at scale. Before this I worked on NLP pipelines, Glue/Spark ETL, and API governance at a large bank.
+👨‍💻 I work on email infrastructure at Bird, mostly around Momentum, a high-volume MTA, and the services around it. My day to day is reliability at scale. Before this I worked on NLP pipelines, Glue/Spark ETL, and API governance at a large bank.
 
 ### 🌱 Currently digging into
 
